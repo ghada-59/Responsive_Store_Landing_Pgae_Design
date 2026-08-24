@@ -1,0 +1,89 @@
+/* ================= PARAMÈTRES GÉNÉRAUX ================= */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 75px; /* Décalage pour la navbar fixe */
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333333;
+}
+
+/* ================= HEADER / NAVBAR ================= */
+.navbar {
+  backdrop-filter: blur(8px);
+  background-color: rgba(33, 37, 41, 0.95) !important;
+}
+
+.nav-link {
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* ================= HERO SECTION ================= */
+.hero-section {
+  min-height: 90vh;
+  padding-top: 100px;
+  padding-bottom: 60px;
+  background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+    url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80")
+      no-repeat center center/cover;
+}
+
+/* ================= CARTES PRODUITS ================= */
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15) !important;
+}
+
+.product-card img {
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.05); /* Effet de zoom fluide au survol */
+}
+
+/* Alignement parfait des boutons en bas de carte */
+.product-card .card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ================= FOOTER ================= */
+.hover-warning:hover {
+  color: #ffc107 !important;
+  transition: color 0.2s ease;
+}
+
+/* ================= RESPONSIVE (MEDIA QUERIES) ================= */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background-color: rgba(33, 37, 41, 0.98);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-section p {
+    font-size: 1rem;
+  }
+}
